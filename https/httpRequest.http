@@ -1,0 +1,15 @@
+### POST
+POST http://localhost:8080/criar
+Content-Type: application/json
+
+{
+  "valor": 20.8,
+  "data": "2020-08-07T12:34:56.789-03:00"
+}
+
+### GET
+GET http://localhost:8080/listar
+###
+
+
+GET http://localhost:8080/estatistica
